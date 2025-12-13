@@ -64,18 +64,8 @@ Interface web moderna e responsiva para o sistema **Expense Control**. Desenvolv
    O projeto estará rodando em: http://localhost:5173
    ```
 
-📂 Estrutura de Pastas
-A organização do código segue as boas práticas do React:
+![Estrutura](https://i.postimg.cc/QCcyJFwC/Screenshot-6.jpg)
 
-src/
-├── components/      # Componentes visuais
-│   ├── pages/       # Telas completas (Home, Transacoes, Pessoas)
-│   └── shared/      # Componentes reutilizáveis (Navbar, Layout)
-├── services/        # Configuração do Axios e chamadas à API
-├── types/           # Interfaces TypeScript (DTOs)
-├── App.tsx          # Componente Raiz
-├── main.tsx         # Ponto de entrada (Vite)
-└── routes.tsx       # Configuração de Rotas
 
 📸 Preview
 
